@@ -8,7 +8,7 @@
 [![Languages](https://skillicons.dev/icons?i=python,js,c,html,css)](https://skillicons.dev)
 
 ## 🛠️ Frameworks & Libraries
-[![Frameworks](https://skillicons.dev/icons?i=django,fastapi,opencv)](https://skillicons.dev)
+[![Frameworks](https://skillicons.dev/icons?i=django,flutter,dart,fastapi,opencv)](https://skillicons.dev)
 
 ## 📊 Data & Visualization
 [![Data](https://skillicons.dev/icons?i=python)](https://skillicons.dev)
